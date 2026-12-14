@@ -1,4 +1,7 @@
 ## 简体中文
 - 同步官方 **v1.3.5** 全部更新（适配 Antigravity 2.40.0、相册扫描配对码、桌面快捷方式、Android 16 Live Updates、/btw 升级独立会话、性能优化等）
 - 保留全部定制功能：对话首页 + 左侧抽屉、冷启动恢复上次会话、全屏右滑推开抽屉、平板常驻双栏、禁用卡片左右滑动防误触、侧边列表可折叠日期分组
-- **新增**：支持应用内检查更新与一键安装，并针对国内网络启用多节点并发镜像竞速（`gh-proxy.org` / `hk.gh-proxy.org` / `edgeone.gh-proxy.com` / `cdn.gh-proxy.org` / `ghproxy.net` / `ghfast.top`）及自定义签名证书校验
+- **应用内自更新 & 国内加速**：
+  - 每次冷启动自动检测更新并弹窗提示；发现更新、下载进度条、授权与安装全程在同一弹窗内完成
+  - 支持多节点并发国内镜像竞速（`gh-proxy.org` / `hk.gh-proxy.org` / `edgeone.gh-proxy.com` / `cdn.gh-proxy.org` / `ghproxy.net` / `ghfast.top`）
+  - 开启安装未知应用权限返回后自动刷新状态并拉起系统安装器
